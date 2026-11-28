@@ -11,24 +11,24 @@
   ],
   "count": 74,
   "degraded": true,
-  "contentHash": "sha256:c2b4c454d2df7ce510a9bae680053741376af906e8d6f58217a23443191b04f5",
+  "contentHash": "sha256:2c7ecdb5115edea7fcb322d513e2a776bd73e1e2feb451bda3af7c4a2f37ddbd",
   "contentHashAlgo": "jcs-sha256-v1",
   "coreVersion": "0.13.4",
-  "generatedAt": "2026-11-28T07:48:05.593871Z",
+  "generatedAt": "2026-11-28T08:12:44.8805839Z",
   "repos": [
     {
       "fullName": "cursor/plugins",
       "url": "https://github.com/cursor/plugins",
       "description": "Cursor plugin specification and official plugins",
       "language": "typescript",
-      "stars": 20063,
+      "stars": 20067,
       "starsInPeriod": 243,
-      "forks": 2244,
+      "forks": 2246,
       "rank": 1,
       "source": "trending-html",
-      "summary": "[原文] Cursor plugin specification and official plugins",
+      "summary": "Cursor 插件规范与官方插件集合，供开发者编写并集成编辑器扩展。",
       "summaryLang": "zh",
-      "summarySource": "original"
+      "summarySource": "model"
     },
     {
       "fullName": "datazip-inc/olake-go",
@@ -40,23 +40,23 @@
       "forks": 353,
       "rank": 2,
       "source": "trending-html",
-      "summary": "[原文] OLake Go: open-source replication from databases, Kafka and S3 to Apache Iceberg and Parquet. Sources: Postgres, MySQL, MongoDB, Oracle, MSSQL, DB2, Kafka, S3. Formerly datazip-inc/olake. Table maintenance lives in datazip-inc/olake-fusion.",
+      "summary": "开源数据复制工具，把 Postgres、MySQL、MongoDB、Kafka、S3 等同步到 Iceberg 与 Parquet。",
       "summaryLang": "zh",
-      "summarySource": "original"
+      "summarySource": "model"
     },
     {
       "fullName": "elementalsouls/Claude-BugHunter",
       "url": "https://github.com/elementalsouls/Claude-BugHunter",
       "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
       "language": "python",
-      "stars": 26465,
+      "stars": 26485,
       "starsInPeriod": 1608,
-      "forks": 2704,
+      "forks": 2708,
       "rank": 3,
       "source": "trending-html",
-      "summary": "[原文] A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+      "summary": "面向漏洞挖掘与外部红队工作的 Claude Code 技能包，含大量技能、命令与已披露报告模式。",
       "summaryLang": "zh",
-      "summarySource": "original"
+      "summarySource": "model"
     },
     {
       "fullName": "janhq/jan",
@@ -65,68 +65,68 @@
       "language": "rust",
       "stars": 46252,
       "starsInPeriod": 48,
-      "forks": 3286,
+      "forks": 3287,
       "rank": 4,
       "source": "trending-html",
-      "summary": "[原文] Jan is an open source alternative to ChatGPT that runs 100% offline on your computer.",
+      "summary": "可完全离线在本地运行的桌面大模型客户端，作为 ChatGPT 的开源替代。",
       "summaryLang": "zh",
-      "summarySource": "original"
+      "summarySource": "model"
     },
     {
       "fullName": "HKUDS/CLI-Anything",
       "url": "https://github.com/HKUDS/CLI-Anything",
       "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
       "language": "python",
-      "stars": 67137,
+      "stars": 67146,
       "starsInPeriod": 666,
-      "forks": 6175,
+      "forks": 6176,
       "rank": 5,
       "source": "trending-html",
-      "summary": "[原文] \"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+      "summary": "为各类软件提供命令行接入方式，使其能被 AI Agent 直接调用，并配 CLI-Hub 入口。",
       "summaryLang": "zh",
-      "summarySource": "original"
+      "summarySource": "model"
     },
     {
       "fullName": "firecrawl/firecrawl",
       "url": "https://github.com/firecrawl/firecrawl",
       "description": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
       "language": "typescript",
-      "stars": 211858,
+      "stars": 211869,
       "starsInPeriod": 822,
       "forks": 11154,
       "rank": 6,
       "source": "trending-html",
-      "summary": "[原文] Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
+      "summary": "为 AI 智能体提供统一的搜索、抓取与 550+ 数据源接入 API，简化知识获取。",
       "summaryLang": "zh",
-      "summarySource": "original"
+      "summarySource": "model"
     },
     {
       "fullName": "malisper/pgrust",
       "url": "https://github.com/malisper/pgrust",
       "description": "Postgres rewritten in Rust, now faster than Postgres and Clickhouse",
       "language": "rust",
-      "stars": 6115,
+      "stars": 6118,
       "starsInPeriod": 17,
       "forks": 249,
       "rank": 7,
       "source": "trending-html",
-      "summary": "[原文] Postgres rewritten in Rust, now faster than Postgres and Clickhouse",
+      "summary": "用 Rust 重写 PostgreSQL，面向追求更高查询性能的团队，号称快于 Postgres 与 ClickHouse。",
       "summaryLang": "zh",
-      "summarySource": "original"
+      "summarySource": "model"
     },
     {
       "fullName": "obra/superpowers",
       "url": "https://github.com/obra/superpowers",
       "description": "An agentic skills framework \u0026 software development methodology that works.",
       "language": "shell",
-      "stars": 328541,
+      "stars": 328556,
       "starsInPeriod": 922,
-      "forks": 29200,
+      "forks": 29203,
       "rank": 8,
       "source": "trending-html",
-      "summary": "[原文] An agentic skills framework \u0026 software development methodology that works.",
+      "summary": "面向 AI 编码智能体的技能框架与开发方法论，提供可落地的协作与工作流实践。",
       "summaryLang": "zh",
-      "summarySource": "original"
+      "summarySource": "model"
     },
     {
       "fullName": "vxcontrol/pentagi",
@@ -138,9 +138,9 @@
       "forks": 5667,
       "rank": 9,
       "source": "trending-html",
-      "summary": "[原文] Fully autonomous AI Agents system capable of performing complex penetration testing tasks",
+      "summary": "自主 AI 智能体系统，用于自动执行复杂的渗透测试任务，降低安全测试人力成本。",
       "summaryLang": "zh",
-      "summarySource": "original"
+      "summarySource": "model"
     },
     {
       "fullName": "Tencent/LoopForge",
@@ -152,37 +152,37 @@
       "forks": 881,
       "rank": 10,
       "source": "trending-html",
-      "summary": "[原文] Self-hosted workflows for coding-agent delivery. Orchestrate CodeBuddy, Codex and Claude Code with scripts and human approval gates. Includes Local workflows for coding assistants.",
+      "summary": "自托管编码智能体交付工作流，编排 CodeBuddy、Codex 与 Claude Code 并支持人工审批。",
       "summaryLang": "zh",
-      "summarySource": "original"
+      "summarySource": "model"
     },
     {
       "fullName": "google-labs-code/stitch-skills",
       "url": "https://github.com/google-labs-code/stitch-skills",
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "language": "typescript",
-      "stars": 13669,
+      "stars": 13674,
       "starsInPeriod": 311,
-      "forks": 1634,
+      "forks": 1635,
       "rank": 11,
       "source": "trending-html",
-      "summary": "[原文] A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+      "summary": "面向 Stitch MCP 服务器的 Agent Skills 技能库，可被 Gemini CLI、Claude Code、Cursor 等编码代理复用。",
       "summaryLang": "zh",
-      "summarySource": "original"
+      "summarySource": "model"
     },
     {
       "fullName": "jingyaogong/minimind",
       "url": "https://github.com/jingyaogong/minimind",
       "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
       "language": "python",
-      "stars": 72332,
+      "stars": 72342,
       "starsInPeriod": 660,
       "forks": 9460,
       "rank": 12,
       "source": "trending-html",
-      "summary": "[原文] 🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+      "summary": "从零训练 64M 参数小语言模型的教程与代码，主打两小时完成训练，适合学习大模型原理的开发者。",
       "summaryLang": "zh",
-      "summarySource": "original"
+      "summarySource": "model"
     },
     {
       "fullName": "pola-rs/polars",
@@ -194,9 +194,9 @@
       "forks": 3275,
       "rank": 13,
       "source": "trending-html",
-      "summary": "[原文] Extremely fast Query Engine for DataFrames, written in Rust",
+      "summary": "用 Rust 编写的高速 DataFrame 查询引擎，为数据分析和 ETL 场景提供低开销的列式计算。",
       "summaryLang": "zh",
-      "summarySource": "original"
+      "summarySource": "model"
     },
     {
       "fullName": "agent-substrate/substrate",
@@ -208,79 +208,79 @@
       "forks": 954,
       "rank": 14,
       "source": "trending-html",
-      "summary": "[原文] Agent Substrate: the core system",
+      "summary": "Go 编写的智能体运行底座核心系统，为构建和调度自动化代理提供基础支撑。",
       "summaryLang": "zh",
-      "summarySource": "original"
+      "summarySource": "model"
     },
     {
       "fullName": "mvanhorn/last30days-skill",
       "url": "https://github.com/mvanhorn/last30days-skill",
       "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
       "language": "python",
-      "stars": 76491,
+      "stars": 76500,
       "starsInPeriod": 675,
-      "forks": 6804,
+      "forks": 6806,
       "rank": 15,
       "source": "trending-html",
-      "summary": "[原文] AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
+      "summary": "AI 代理技能：跨 Reddit、X、YouTube、HN 等平台检索话题并汇总为有依据的近期摘要。",
       "summaryLang": "zh",
-      "summarySource": "original"
+      "summarySource": "model"
     },
     {
       "fullName": "t8y2/dbx",
       "url": "https://github.com/t8y2/dbx",
       "description": "25 MB lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, and Dameng. Built-in AI, MCP Server, CLI, desktop and Docker. | 轻量级跨平台数据库管理工具，支持 MySQL、PostgreSQL、SQLite、Redis、MongoDB、达梦等 100+ 数据库，提供桌面端、Docker、CLI、内置 AI 助手和 MCP。",
       "language": "rust",
-      "stars": 31747,
+      "stars": 31748,
       "starsInPeriod": 163,
       "forks": 2890,
       "rank": 16,
       "source": "trending-html",
-      "summary": "[原文] 25 MB lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, and Dameng. Built-in AI, MCP Server, CLI, desktop and Docker. | 轻量级跨平台数据库管理工具，支持 MySQL、PostgreSQL、SQLite、Redis、MongoDB、达梦等 100+ 数据库，提供桌面端、Docker、CLI、内置 AI 助手和 MCP。",
+      "summary": "轻量跨平台数据库管理客户端，支持百余种数据库，集成 AI 助手、MCP、CLI 与 Docker 部署。",
       "summaryLang": "zh",
-      "summarySource": "original"
+      "summarySource": "model"
     },
     {
       "fullName": "toeverything/AFFiNE",
       "url": "https://github.com/toeverything/AFFiNE",
       "description": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",
       "language": "typescript",
-      "stars": 79578,
+      "stars": 79588,
       "starsInPeriod": 474,
-      "forks": 5852,
+      "forks": 5854,
       "rank": 17,
       "source": "trending-html",
-      "summary": "[原文] There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",
+      "summary": "开源知识库与协作工作区，融合文档编辑、白板与任务规划，注重隐私且可自托管定制。",
       "summaryLang": "zh",
-      "summarySource": "original"
+      "summarySource": "model"
     },
     {
       "fullName": "Tracer-Cloud/opensre",
       "url": "https://github.com/Tracer-Cloud/opensre",
       "description": "The open-source agent for CI/CD reliability.",
       "language": "python",
-      "stars": 16206,
+      "stars": 16207,
       "starsInPeriod": 328,
-      "forks": 2164,
+      "forks": 2166,
       "rank": 18,
       "source": "trending-html",
-      "summary": "[原文] The open-source agent for CI/CD reliability.",
+      "summary": "面向 CI/CD 可靠性的开源智能代理，帮助团队排查流水线故障并提升交付稳定性。",
       "summaryLang": "zh",
-      "summarySource": "original"
+      "summarySource": "model"
     },
     {
       "fullName": "bendlang/bend",
       "url": "https://github.com/bendlang/bend",
       "description": "Bend 2: a fast language that blocks AI mistakes via proof. Install: curl -fsSL https://bend-lang.com/install.sh | sh",
       "language": "typescript",
-      "stars": 25997,
+      "stars": 25998,
       "starsInPeriod": 58,
       "forks": 828,
       "rank": 19,
       "source": "trending-html",
-      "summary": "[原文] Bend 2: a fast language that blocks AI mistakes via proof. Install: curl -fsSL https://bend-lang.com/install.sh | sh",
+      "summary": "Bend 2 编程语言，通过证明机制阻断 AI 生成代码中的错误，主打高性能与可靠性。",
       "summaryLang": "zh",
-      "summarySource": "original"
+      "summarySource": "model"
     },
     {
       "fullName": "getarcaneapp/arcane",
@@ -289,12 +289,12 @@
       "language": "go",
       "stars": 10655,
       "starsInPeriod": 77,
-      "forks": 599,
+      "forks": 600,
       "rank": 20,
       "source": "trending-html",
-      "summary": "[原文] Modern Docker Management, Designed for Everyone",
+      "summary": "面向普通用户的现代 Docker 管理界面，简化容器与镜像的日常运维操作。",
       "summaryLang": "zh",
-      "summarySource": "original"
+      "summarySource": "model"
     },
     {
       "fullName": "juspay/hyperswitch",
@@ -303,68 +303,68 @@
       "language": "rust",
       "stars": 45937,
       "starsInPeriod": 11,
-      "forks": 6706,
+      "forks": 6707,
       "rank": 21,
       "source": "trending-html",
-      "summary": "[原文] Open source, composable payments platform | PCI compliant | SaaS and Self-host options | Enables connectivity to multiple payment, payout, fraud, vault and tokenization providers | Uplifts authorization with intelligent routing and revenue recovery | Reduce payment processing costs with cost observability | Reduces payment ops with reconciliation",
+      "summary": "开源自托管支付编排平台，统一接入多家支付、风控与令牌化服务商，支持智能路由与对账，帮助降低交易成本。",
       "summaryLang": "zh",
-      "summarySource": "original"
+      "summarySource": "model"
     },
     {
       "fullName": "XiaoYouChR/Ghost-Downloader-3",
       "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
       "description": "The only downloader you need. 下载器的集大成者。",
       "language": "python",
-      "stars": 20076,
+      "stars": 20090,
       "starsInPeriod": 836,
-      "forks": 1279,
+      "forks": 1278,
       "rank": 22,
       "source": "trending-html",
-      "summary": "[原文] The only downloader you need. 下载器的集大成者。",
+      "summary": "跨平台通用下载工具，整合多种下载能力并提供图形界面与任务管理，适合日常文件下载。",
       "summaryLang": "zh",
-      "summarySource": "original"
+      "summarySource": "model"
     },
     {
       "fullName": "appwrite/appwrite",
       "url": "https://github.com/appwrite/appwrite",
       "description": "The open-source cloud for agents \u0026 devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more",
       "language": "typescript",
-      "stars": 58613,
+      "stars": 58615,
       "starsInPeriod": 55,
       "forks": 5916,
       "rank": 23,
       "source": "trending-html",
-      "summary": "[原文] The open-source cloud for agents \u0026 devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more",
+      "summary": "开源自托管后端云平台，整合认证、数据库、存储、函数与消息等能力，帮开发者快速搭建应用后端。",
       "summaryLang": "zh",
-      "summarySource": "original"
+      "summarySource": "model"
     },
     {
       "fullName": "lbjlaq/Antigravity-Manager",
       "url": "https://github.com/lbjlaq/Antigravity-Manager",
       "description": "Professional Antigravity Account Manager \u0026 Switcher. One-click seamless account switching for Antigravity Tools. Built with Tauri v2 + React (Rust).专业的 Antigravity 账号管理与切换工具。为 Antigravity 提供一键无缝账号切换功能。",
       "language": "rust",
-      "stars": 34402,
+      "stars": 34409,
       "starsInPeriod": 183,
-      "forks": 3611,
+      "forks": 3610,
       "rank": 24,
       "source": "trending-html",
-      "summary": "[原文] Professional Antigravity Account Manager \u0026 Switcher. One-click seamless account switching for Antigravity Tools. Built with Tauri v2 + React (Rust).专业的 Antigravity 账号管理与切换工具。为 Antigravity 提供一键无缝账号切换功能。",
+      "summary": "面向 Antigravity 用户的账号管理工具，支持一键切换多个账号，基于 Tauri v2 与 React 构建。",
       "summaryLang": "zh",
-      "summarySource": "original"
+      "summarySource": "model"
     },
     {
       "fullName": "multica-ai/multica",
       "url": "https://github.com/multica-ai/multica",
       "description": "Shared task board where people and AI coding agents work as teammates. Source-available, self-hostable.",
       "language": "go",
-      "stars": 58230,
+      "stars": 58235,
       "starsInPeriod": 132,
-      "forks": 7667,
+      "forks": 7668,
       "rank": 25,
       "source": "trending-html",
-      "summary": "[原文] Shared task board where people and AI coding agents work as teammates. Source-available, self-hostable.",
+      "summary": "可自托管的任务看板，让人与 AI 编码代理在同一面板上协作，便于团队统一分配和跟踪任务。",
       "summaryLang": "zh",
-      "summarySource": "original"
+      "summarySource": "model"
     },
     {
       "fullName": "SaladDay/cc-switch-cli",
@@ -376,9 +376,9 @@
       "forks": 384,
       "rank": 26,
       "source": "trending-html",
-      "summary": "[原文] ⭐️ A cross-platform CLI All-in-One assistant tool for Claude Code, Codex \u0026 Gemini CLI.",
+      "summary": "面向使用 Claude Code、Codex 与 Gemini CLI 的开发者，提供跨平台命令行一站式配置与切换助手。",
       "summaryLang": "zh",
-      "summarySource": "original"
+      "summarySource": "model"
     },
     {
       "fullName": "mastra-ai/mastra",
@@ -390,65 +390,65 @@
       "forks": 3151,
       "rank": 27,
       "source": "trending-html",
-      "summary": "[原文] Mastra is the modern TypeScript framework for AI-powered applications and agents.",
+      "summary": "用 TypeScript 构建 AI 应用与智能体的开发框架，帮助开发者组织模型调用与工作流。",
       "summaryLang": "zh",
-      "summarySource": "original"
+      "summarySource": "model"
     },
     {
       "fullName": "nginx/nginx",
       "url": "https://github.com/nginx/nginx",
       "description": "The official NGINX Open Source repository.",
       "language": "c",
-      "stars": 33700,
+      "stars": 33701,
       "starsInPeriod": 146,
-      "forks": 8486,
+      "forks": 8487,
       "rank": 28,
       "source": "trending-html",
-      "summary": "[原文] The official NGINX Open Source repository.",
+      "summary": "NGINX 开源版的官方代码仓库，包含高性能 Web 服务器与反向代理的完整源码。",
       "summaryLang": "zh",
-      "summarySource": "original"
+      "summarySource": "model"
     },
     {
       "fullName": "opensandbox-group/OpenSandbox",
       "url": "https://github.com/opensandbox-group/OpenSandbox",
       "description": "Secure, Fast, and Extensible Sandbox runtime for AI agents.",
       "language": "go",
-      "stars": 17990,
+      "stars": 17992,
       "starsInPeriod": 36,
       "forks": 1746,
       "rank": 29,
       "source": "trending-html",
-      "summary": "[原文] Secure, Fast, and Extensible Sandbox runtime for AI agents.",
+      "summary": "面向 AI 智能体的沙箱运行时，用 Go 实现，注重安全隔离、启动速度与可扩展性。",
       "summaryLang": "zh",
-      "summarySource": "original"
+      "summarySource": "model"
     },
     {
       "fullName": "zhouxiaoka/autoclip",
       "url": "https://github.com/zhouxiaoka/autoclip",
       "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping \u0026 MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
       "language": "python",
-      "stars": 17740,
+      "stars": 17755,
       "starsInPeriod": 718,
-      "forks": 2502,
+      "forks": 2503,
       "rank": 30,
       "source": "trending-html",
-      "summary": "[原文] AutoClip｜The open-source OpusClip alternative — local-first AI clipping \u0026 MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+      "summary": "本地运行的 AI 视频剪辑桌面工具，把播客、访谈等长视频自动切成带字幕与封面的短视频。",
       "summaryLang": "zh",
-      "summarySource": "original"
+      "summarySource": "model"
     },
     {
       "fullName": "0xPlaygrounds/rig",
       "url": "https://github.com/0xPlaygrounds/rig",
       "description": "⚙️🦀 Build modular and scalable LLM Applications in Rust",
       "language": "rust",
-      "stars": 9295,
+      "stars": 9296,
       "starsInPeriod": 15,
       "forks": 1035,
       "rank": 31,
       "source": "trending-html",
-      "summary": "[原文] ⚙️🦀 Build modular and scalable LLM Applications in Rust",
+      "summary": "用 Rust 构建模块化、可扩展 LLM 应用的开发框架，面向需要高性能与类型安全的 Rust 开发者。",
       "summaryLang": "zh",
-      "summarySource": "original"
+      "summarySource": "model"
     },
     {
       "fullName": "Imbad0202/academic-research-skills",
@@ -460,9 +460,9 @@
       "forks": 4486,
       "rank": 32,
       "source": "trending-html",
-      "summary": "[原文] Academic Research Skills for Claude Code: research → write → review → revise → finalize",
+      "summary": "为 Claude Code 提供的学术研究技能集，覆盖选题调研、写作、审稿、修订到定稿的完整流程。",
       "summaryLang": "zh",
-      "summarySource": "original"
+      "summarySource": "model"
     },
     {
       "fullName": "nats-io/nats-server",
@@ -474,107 +474,107 @@
       "forks": 2070,
       "rank": 33,
       "source": "trending-html",
-      "summary": "[原文] High-Performance server for NATS.io, the cloud and edge native messaging system.",
+      "summary": "NATS 云与边缘原生消息系统的高性能服务端，为分布式应用提供轻量低延迟的消息通信。",
       "summaryLang": "zh",
-      "summarySource": "original"
+      "summarySource": "model"
     },
     {
       "fullName": "openvinotoolkit/openvino",
       "url": "https://github.com/openvinotoolkit/openvino",
       "description": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
       "language": "c++",
-      "stars": 12978,
+      "stars": 12982,
       "starsInPeriod": 151,
       "forks": 3814,
       "rank": 34,
       "source": "trending-html",
-      "summary": "[原文] OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
+      "summary": "开源工具包，用于优化 AI 模型并在多种硬件平台上高效部署推理。",
       "summaryLang": "zh",
-      "summarySource": "original"
+      "summarySource": "model"
     },
     {
       "fullName": "tianma-if/edgeever",
       "url": "https://github.com/tianma-if/edgeever",
       "description": "AI-native note-taking app \u0026 Evernote/Obsidian alternative. Instant all-platform sync, rich notes (tables, mind maps, diagrams, posters), web clipper \u0026 MCP. 100% free on Cloudflare or Docker.",
       "language": "typescript",
-      "stars": 3704,
+      "stars": 3706,
       "starsInPeriod": 63,
       "forks": 1900,
       "rank": 35,
       "source": "trending-html",
-      "summary": "[原文] AI-native note-taking app \u0026 Evernote/Obsidian alternative. Instant all-platform sync, rich notes (tables, mind maps, diagrams, posters), web clipper \u0026 MCP. 100% free on Cloudflare or Docker.",
+      "summary": "AI 原生笔记应用，支持全平台即时同步、表格思维导图等富内容与网页剪藏，可免费自托管部署。",
       "summaryLang": "zh",
-      "summarySource": "original"
+      "summarySource": "model"
     },
     {
       "fullName": "cathrynlavery/diagram-design",
       "url": "https://github.com/cathrynlavery/diagram-design",
       "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
       "language": "html",
-      "stars": 74591,
+      "stars": 74596,
       "starsInPeriod": 725,
-      "forks": 5035,
+      "forks": 5038,
       "rank": 36,
       "source": "trending-html",
-      "summary": "[原文] Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+      "summary": "为 Claude Code、Codex 等 AI 编程工具提供 52 种编辑风格图表模板，输出自包含 HTML 与 SVG。",
       "summaryLang": "zh",
-      "summarySource": "original"
+      "summarySource": "model"
     },
     {
       "fullName": "gastownhall/beads",
       "url": "https://github.com/gastownhall/beads",
       "description": "Beads - A memory upgrade for your coding agent",
       "language": "go",
-      "stars": 29177,
+      "stars": 29179,
       "starsInPeriod": 43,
       "forks": 1964,
       "rank": 37,
       "source": "trending-html",
-      "summary": "[原文] Beads - A memory upgrade for your coding agent",
+      "summary": "给编码智能体加上记忆层，让它在多次会话之间保留上下文与工作状态。",
       "summaryLang": "zh",
-      "summarySource": "original"
+      "summarySource": "model"
     },
     {
       "fullName": "rtk-ai/rtk",
       "url": "https://github.com/rtk-ai/rtk",
       "description": "CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies",
       "language": "rust",
-      "stars": 88067,
+      "stars": 88069,
       "starsInPeriod": 133,
       "forks": 5669,
       "rank": 38,
       "source": "trending-html",
-      "summary": "[原文] CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies",
+      "summary": "命令行代理，压缩常见开发命令的输出，为 LLM 节省 60-90% token；单个 Rust 二进制，无依赖。",
       "summaryLang": "zh",
-      "summarySource": "original"
+      "summarySource": "model"
     },
     {
       "fullName": "twentyhq/twenty",
       "url": "https://github.com/twentyhq/twenty",
       "description": "The open alternative to Salesforce, designed for AI.",
       "language": "typescript",
-      "stars": 61576,
+      "stars": 61577,
       "starsInPeriod": 46,
       "forks": 10213,
       "rank": 39,
       "source": "trending-html",
-      "summary": "[原文] The open alternative to Salesforce, designed for AI.",
+      "summary": "开源 CRM，作为 Salesforce 的替代方案，面向希望在 AI 辅助下管理客户与销售流程的团队。",
       "summaryLang": "zh",
-      "summarySource": "original"
+      "summarySource": "model"
     },
     {
       "fullName": "wshobson/agents",
       "url": "https://github.com/wshobson/agents",
       "description": "Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool by generators with validation and evals.",
       "language": "python",
-      "stars": 42997,
+      "stars": 42998,
       "starsInPeriod": 62,
       "forks": 4557,
       "rank": 40,
       "source": "trending-html",
-      "summary": "[原文] Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool by generators with validation and evals.",
+      "summary": "用 Markdown 统一编写插件、代理、技能与命令，再经生成器适配到 Claude Code、Cursor 等多种 AI 编程工具。",
       "summaryLang": "zh",
-      "summarySource": "original"
+      "summarySource": "model"
     },
     {
       "fullName": "TencentCloud/CubeSandbox",
@@ -586,23 +586,23 @@
       "forks": 1251,
       "rank": 41,
       "source": "trending-html",
-      "summary": "[原文] Instant, Concurrent, Secure \u0026 Lightweight Sandbox for AI Agents.",
+      "summary": "面向 AI 智能体的轻量沙盒环境，支持并发与安全隔离，便于快速启动执行任务。",
       "summaryLang": "zh",
-      "summarySource": "original"
+      "summarySource": "model"
     },
     {
       "fullName": "apache/airflow",
       "url": "https://github.com/apache/airflow",
       "description": "Apache Airflow - A platform to programmatically author, schedule, and monitor workflows",
       "language": "python",
-      "stars": 47720,
+      "stars": 47721,
       "starsInPeriod": 22,
       "forks": 18414,
       "rank": 42,
       "source": "trending-html",
-      "summary": "[原文] Apache Airflow - A platform to programmatically author, schedule, and monitor workflows",
+      "summary": "用代码编排、调度和监控数据工作流的平台，适合数据团队构建可维护的批处理管道。",
       "summaryLang": "zh",
-      "summarySource": "original"
+      "summarySource": "model"
     },
     {
       "fullName": "hieunc229/mailflare",
@@ -614,23 +614,23 @@
       "forks": 1404,
       "rank": 43,
       "source": "trending-html",
-      "summary": "[原文] Email for professionals and teams",
+      "summary": "面向专业人士与团队的邮件工具，基于 Cloudflare 提供收发与协作能力。",
       "summaryLang": "zh",
-      "summarySource": "original"
+      "summarySource": "model"
     },
     {
       "fullName": "rustdesk/rustdesk",
       "url": "https://github.com/rustdesk/rustdesk",
       "description": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
       "language": "rust",
-      "stars": 131881,
+      "stars": 131885,
       "starsInPeriod": 224,
-      "forks": 21357,
+      "forks": 21358,
       "rank": 44,
       "source": "trending-html",
-      "summary": "[原文] An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
+      "summary": "可自托管的开源远程桌面应用，为 TeamViewer 等商业方案提供替代选择。",
       "summaryLang": "zh",
-      "summarySource": "original"
+      "summarySource": "model"
     },
     {
       "fullName": "Autumn-27/ScopeSentry",
@@ -642,9 +642,9 @@
       "forks": 738,
       "rank": 45,
       "source": "trending-html",
-      "summary": "[原文] ScopeSentry-Cyberspace mapping, subdomain enumeration, port scanning, sensitive information discovery, vulnerability scanning, distributed nodes",
+      "summary": "面向安全测试的网络资产测绘平台，集子域名、端口、敏感信息与漏洞扫描及分布式节点于一体。",
       "summaryLang": "zh",
-      "summarySource": "original"
+      "summarySource": "model"
     },
     {
       "fullName": "colbymchenry/codegraph",
@@ -665,9 +665,9 @@
       "url": "https://github.com/microsoft/markitdown",
       "description": "Python tool for converting files and office documents to Markdown.",
       "language": "python",
-      "stars": 198793,
+      "stars": 198797,
       "starsInPeriod": 167,
-      "forks": 15107,
+      "forks": 15109,
       "rank": 47,
       "source": "trending-html",
       "summary": "[原文] Python tool for converting files and office documents to Markdown.",
@@ -679,9 +679,9 @@
       "url": "https://github.com/perspective-dev/perspective",
       "description": "A data visualization and analytics component, especially well-suited for large and/or streaming datasets.",
       "language": "rust",
-      "stars": 11840,
+      "stars": 11841,
       "starsInPeriod": 30,
-      "forks": 1387,
+      "forks": 1388,
       "rank": 48,
       "source": "trending-html",
       "summary": "[原文] A data visualization and analytics component, especially well-suited for large and/or streaming datasets.",
@@ -693,7 +693,7 @@
       "url": "https://github.com/SWE-agent/mini-swe-agent",
       "description": "The 100 line AI agent that solves GitHub issues or helps you in your command line. Radically simple, no huge configs, no giant monorepo—but scores \u003e74% on SWE-bench verified!",
       "language": "python",
-      "stars": 10149,
+      "stars": 10150,
       "starsInPeriod": 28,
       "forks": 1374,
       "rank": 49,
@@ -721,28 +721,28 @@
       "url": "https://github.com/louis-e/arnis",
       "description": "Generate any location from the real world in Minecraft with a high level of detail.",
       "language": "rust",
-      "stars": 18874,
+      "stars": 18875,
       "starsInPeriod": 15,
       "forks": 1597,
       "rank": 51,
       "source": "trending-html",
-      "summary": "[原文] Generate any location from the real world in Minecraft with a high level of detail.",
+      "summary": "用 Rust 将现实世界任意地点的地理数据高精度转换为 Minecraft 地图，供玩家与创作者搭建真实场景。",
       "summaryLang": "zh",
-      "summarySource": "original"
+      "summarySource": "model"
     },
     {
       "fullName": "mjmirza/app-store-compliance",
       "url": "https://github.com/mjmirza/app-store-compliance",
       "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 125 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
       "language": "shell",
-      "stars": 8074,
+      "stars": 8093,
       "starsInPeriod": 530,
-      "forks": 608,
+      "forks": 610,
       "rank": 52,
       "source": "trending-html",
-      "summary": "[原文] Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 125 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
+      "summary": "面向移动开发者的上架合规手册与提交前检查工具，收录常见拒审模式、隐私清单与法规截止日期，并可供 AI 编程助手调用。",
       "summaryLang": "zh",
-      "summarySource": "original"
+      "summarySource": "model"
     },
     {
       "fullName": "visgl/deck.gl",
@@ -754,37 +754,37 @@
       "forks": 2311,
       "rank": 53,
       "source": "trending-html",
-      "summary": "[原文] WebGL2 powered visualization framework",
+      "summary": "基于 WebGL2 的大规模数据可视化框架，为地图与地理场景提供高性能图层渲染能力。",
       "summaryLang": "zh",
-      "summarySource": "original"
+      "summarySource": "model"
     },
     {
       "fullName": "Fission-AI/OpenSpec",
       "url": "https://github.com/Fission-AI/OpenSpec",
       "description": "Spec-driven development (SDD) for AI coding assistants.",
       "language": "typescript",
-      "stars": 75913,
+      "stars": 75918,
       "starsInPeriod": 92,
       "forks": 5207,
       "rank": 54,
       "source": "trending-html",
-      "summary": "[原文] Spec-driven development (SDD) for AI coding assistants.",
+      "summary": "面向 AI 编程助手的规格驱动开发工具，用结构化规格文档约束需求与实现流程。",
       "summaryLang": "zh",
-      "summarySource": "original"
+      "summarySource": "model"
     },
     {
       "fullName": "putyy/res-downloader",
       "url": "https://github.com/putyy/res-downloader",
       "description": "视频号、小程序、抖音、快手、小红书、直播流、m3u8、酷狗、QQ音乐等常见网络资源下载!",
       "language": "go",
-      "stars": 21603,
+      "stars": 21604,
       "starsInPeriod": 15,
       "forks": 2649,
       "rank": 55,
       "source": "trending-html",
-      "summary": "[原文] 视频号、小程序、抖音、快手、小红书、直播流、m3u8、酷狗、QQ音乐等常见网络资源下载!",
+      "summary": "用 Go 编写的网络资源下载工具，支持视频号、抖音、快手、小红书及 m3u8 直播流等平台内容抓取。",
       "summaryLang": "zh",
-      "summarySource": "original"
+      "summarySource": "model"
     },
     {
       "fullName": "pytorch/torchtitan",
@@ -796,9 +796,9 @@
       "forks": 1105,
       "rank": 56,
       "source": "trending-html",
-      "summary": "[原文] A PyTorch native platform for training generative AI models",
+      "summary": "基于 PyTorch 的生成式 AI 大模型训练平台，面向需要可扩展分布式训练的研发者。",
       "summaryLang": "zh",
-      "summarySource": "original"
+      "summarySource": "model"
     },
     {
       "fullName": "wealthfolio/wealthfolio",
@@ -810,163 +810,163 @@
       "forks": 858,
       "rank": 57,
       "source": "trending-html",
-      "summary": "[原文] A beautiful, private, local-first personal finance tracker. Investments, net worth, spending, and simulations.",
+      "summary": "本地优先的私人理财追踪工具，帮助个人管理投资、净资产、支出并做模拟测算。",
       "summaryLang": "zh",
-      "summarySource": "original"
+      "summarySource": "model"
     },
     {
       "fullName": "awslabs/cli-agent-orchestrator",
       "url": "https://github.com/awslabs/cli-agent-orchestrator",
       "description": "Multi-agent orchestration for AI coding CLIs — Claude Code, Kiro, Codex, and more, coordinated in isolated tmux sessions",
       "language": "python",
-      "stars": 1729,
+      "stars": 1730,
       "starsInPeriod": 29,
       "forks": 356,
       "rank": 58,
       "source": "trending-html",
-      "summary": "[原文] Multi-agent orchestration for AI coding CLIs — Claude Code, Kiro, Codex, and more, coordinated in isolated tmux sessions",
+      "summary": "面向 AI 编码命令行工具的多智能体编排框架，在隔离 tmux 会话中协调 Claude Code、Codex 等协同工作。",
       "summaryLang": "zh",
-      "summarySource": "original"
+      "summarySource": "model"
     },
     {
       "fullName": "ruffle-rs/ruffle",
       "url": "https://github.com/ruffle-rs/ruffle",
       "description": "A Flash Player emulator written in Rust",
       "language": "rust",
-      "stars": 18974,
+      "stars": 18975,
       "starsInPeriod": 7,
       "forks": 1207,
       "rank": 59,
       "source": "trending-html",
-      "summary": "[原文] A Flash Player emulator written in Rust",
+      "summary": "用 Rust 编写的 Flash 播放器模拟器，让用户在现代浏览器中继续运行 SWF 内容。",
       "summaryLang": "zh",
-      "summarySource": "original"
+      "summarySource": "model"
     },
     {
       "fullName": "solidjs/solid",
       "url": "https://github.com/solidjs/solid",
       "description": "A declarative, efficient, and flexible JavaScript library for building user interfaces.",
       "language": "typescript",
-      "stars": 36988,
+      "stars": 36990,
       "starsInPeriod": 17,
       "forks": 1215,
       "rank": 60,
       "source": "trending-html",
-      "summary": "[原文] A declarative, efficient, and flexible JavaScript library for building user interfaces.",
+      "summary": "声明式、细粒度响应式的 JavaScript UI 库，适合构建高性能交互界面。",
       "summaryLang": "zh",
-      "summarySource": "original"
+      "summarySource": "model"
     },
     {
       "fullName": "NYLLON-SOFTWARE/SignuDoc",
       "url": "https://github.com/NYLLON-SOFTWARE/SignuDoc",
       "description": "Open-source document signature platform. Not affiliated with DocuSign.",
       "language": "typescript",
-      "stars": 3591,
+      "stars": 3597,
       "starsInPeriod": 197,
-      "forks": 770,
+      "forks": 772,
       "rank": 61,
       "source": "trending-html",
-      "summary": "[原文] Open-source document signature platform. Not affiliated with DocuSign.",
+      "summary": "开源电子文档签署平台，供团队自行部署并管理签名流程，替代商业电子签服务。",
       "summaryLang": "zh",
-      "summarySource": "original"
+      "summarySource": "model"
     },
     {
       "fullName": "vllm-project/vllm-ascend",
       "url": "https://github.com/vllm-project/vllm-ascend",
       "description": "Community maintained hardware plugin for vLLM on Huawei Ascend",
       "language": "python",
-      "stars": 3161,
+      "stars": 3162,
       "starsInPeriod": 5,
       "forks": 2863,
       "rank": 62,
       "source": "trending-html",
-      "summary": "[原文] Community maintained hardware plugin for vLLM on Huawei Ascend",
+      "summary": "社区维护的 vLLM 硬件插件，让推理服务跑在华为昇腾 NPU 上。",
       "summaryLang": "zh",
-      "summarySource": "original"
+      "summarySource": "model"
     },
     {
       "fullName": "FlashML-org/FreeVideo",
       "url": "https://github.com/FlashML-org/FreeVideo",
       "description": "Make videos on the computer you already own. FreeVideo runs MiniMax H3 in as little as 8 GB of VRAM and 16 GB of RAM, and adapts its acceleration path to your hardware.",
       "language": "python",
-      "stars": 5167,
+      "stars": 5168,
       "starsInPeriod": 74,
-      "forks": 725,
+      "forks": 726,
       "rank": 63,
       "source": "trending-html",
-      "summary": "[原文] Make videos on the computer you already own. FreeVideo runs MiniMax H3 in as little as 8 GB of VRAM and 16 GB of RAM, and adapts its acceleration path to your hardware.",
+      "summary": "在普通电脑上本地生成视频，8GB 显存、16GB 内存即可运行 MiniMax H3，并按硬件自动选择加速方案。",
       "summaryLang": "zh",
-      "summarySource": "original"
+      "summarySource": "model"
     },
     {
       "fullName": "croffasia/itsaplan",
       "url": "https://github.com/croffasia/itsaplan",
       "description": "⭐️⭐️⭐️ Open-source, self-hosted alternative to Linear and Plane. Project management and issue tracking where teams and AI agents work side by side to plan and ship products.",
       "language": "typescript",
-      "stars": 2726,
+      "stars": 2728,
       "starsInPeriod": 29,
       "forks": 368,
       "rank": 64,
       "source": "trending-html",
-      "summary": "[原文] ⭐️⭐️⭐️ Open-source, self-hosted alternative to Linear and Plane. Project management and issue tracking where teams and AI agents work side by side to plan and ship products.",
+      "summary": "可自托管的项目管理与问题跟踪系统，让团队和 AI 代理协同规划并交付产品。",
       "summaryLang": "zh",
-      "summarySource": "original"
+      "summarySource": "model"
     },
     {
       "fullName": "anomalyco/opencode",
       "url": "https://github.com/anomalyco/opencode",
       "description": "The open source coding agent.",
       "language": "typescript",
-      "stars": 229672,
+      "stars": 229673,
       "starsInPeriod": 277,
-      "forks": 31279,
+      "forks": 31282,
       "rank": 65,
       "source": "trending-html",
-      "summary": "[原文] The open source coding agent.",
+      "summary": "开源编码代理，帮助开发者自动完成代码编写与修改等开发任务。",
       "summaryLang": "zh",
-      "summarySource": "original"
+      "summarySource": "model"
     },
     {
       "fullName": "superdesigndev/treg",
       "url": "https://github.com/superdesigndev/treg",
       "description": "OpenRouter for agent tools. Join community here: https://discord.gg/6mQYYfFMAn",
       "language": "python",
-      "stars": 9824,
+      "stars": 9826,
       "starsInPeriod": 282,
       "forks": 1021,
       "rank": 66,
       "source": "trending-html",
-      "summary": "[原文] OpenRouter for agent tools. Join community here: https://discord.gg/6mQYYfFMAn",
+      "summary": "为 AI 智能体提供工具聚合与路由服务，像 OpenRouter 一样统一发现和调用各类 agent 工具。",
       "summaryLang": "zh",
-      "summarySource": "original"
+      "summarySource": "model"
     },
     {
       "fullName": "earendil-works/pi",
       "url": "https://github.com/earendil-works/pi",
       "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
       "language": "typescript",
-      "stars": 124398,
+      "stars": 124400,
       "starsInPeriod": 235,
       "forks": 16072,
       "rank": 67,
       "source": "trending-html",
-      "summary": "[原文] AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+      "summary": "面向开发者的 AI 智能体工具集，含统一 LLM 接口、智能体循环、终端界面与编码 CLI。",
       "summaryLang": "zh",
-      "summarySource": "original"
+      "summarySource": "model"
     },
     {
       "fullName": "p-e-w/heretic",
       "url": "https://github.com/p-e-w/heretic",
       "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
       "language": "python",
-      "stars": 43496,
+      "stars": 43499,
       "starsInPeriod": 150,
       "forks": 5488,
       "rank": 68,
       "source": "trending-html",
-      "summary": "[原文] Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
+      "summary": "无需训练即可修改语言模型行为，用于去除审查、抑制套话并减少谄媚式回答。",
       "summaryLang": "zh",
-      "summarySource": "original"
+      "summarySource": "model"
     },
     {
       "fullName": "samuelgursky/davinci-resolve-mcp",
@@ -975,40 +975,40 @@
       "language": "python",
       "stars": 4465,
       "starsInPeriod": 57,
-      "forks": 512,
+      "forks": 513,
       "rank": 69,
       "source": "trending-html",
-      "summary": "[原文] MCP server integration for DaVinci Resolve Studio",
+      "summary": "将 DaVinci Resolve Studio 接入 MCP 的服务器，让 AI 助手可调用其完成剪辑操作。",
       "summaryLang": "zh",
-      "summarySource": "original"
+      "summarySource": "model"
     },
     {
       "fullName": "github/spec-kit",
       "url": "https://github.com/github/spec-kit",
       "description": "💫 Toolkit to help you get started with SDD or any other process!",
       "language": "python",
-      "stars": 152410,
+      "stars": 152422,
       "starsInPeriod": 633,
       "forks": 13688,
       "rank": 70,
       "source": "trending-html",
-      "summary": "[原文] 💫 Toolkit to help you get started with SDD or any other process!",
+      "summary": "围绕规范驱动开发（SDD）的入门工具包，帮助团队按规格文档组织开发流程。",
       "summaryLang": "zh",
-      "summarySource": "original"
+      "summarySource": "model"
     },
     {
       "fullName": "phone-harness/phone-harness",
       "url": "https://github.com/phone-harness/phone-harness",
       "description": "let your agent control your phone",
       "language": "python",
-      "stars": 6193,
+      "stars": 6198,
       "starsInPeriod": 187,
-      "forks": 649,
+      "forks": 650,
       "rank": 71,
       "source": "trending-html",
-      "summary": "[原文] let your agent control your phone",
+      "summary": "让 AI 智能体通过 Python 接口操控手机，实现自动化移动端任务执行。",
       "summaryLang": "zh",
-      "summarySource": "original"
+      "summarySource": "model"
     },
     {
       "fullName": "odoo/odoo",
@@ -1017,12 +1017,12 @@
       "language": "python",
       "stars": 56166,
       "starsInPeriod": 33,
-      "forks": 34433,
+      "forks": 34434,
       "rank": 72,
       "source": "trending-html",
-      "summary": "[原文] Odoo. Open Source Apps To Grow Your Business.",
+      "summary": "开源企业管理应用套件，涵盖 ERP、CRM、电商等模块，适合企业按需部署扩展。",
       "summaryLang": "zh",
-      "summarySource": "original"
+      "summarySource": "model"
     },
     {
       "fullName": "agentscope-ai/agentscope",
@@ -1034,23 +1034,23 @@
       "forks": 3950,
       "rank": 73,
       "source": "trending-html",
-      "summary": "[原文] Build and run agents you can see, understand and trust.",
+      "summary": "面向 Python 开发者的智能体构建与运行框架，强调过程可视、可理解与可信赖。",
       "summaryLang": "zh",
-      "summarySource": "original"
+      "summarySource": "model"
     },
     {
       "fullName": "google-research/paper-orchestra",
       "url": "https://github.com/google-research/paper-orchestra",
       "description": "PaperOrchestra is a multi-agent framework for automated AI research paper writing.",
       "language": "python",
-      "stars": 6691,
+      "stars": 6695,
       "starsInPeriod": 110,
       "forks": 856,
       "rank": 74,
       "source": "trending-html",
-      "summary": "[原文] PaperOrchestra is a multi-agent framework for automated AI research paper writing.",
+      "summary": "多智能体框架，用于自动完成 AI 研究论文的撰写流程，面向科研写作场景。",
       "summaryLang": "zh",
-      "summarySource": "original"
+      "summarySource": "model"
     }
   ]
 }
